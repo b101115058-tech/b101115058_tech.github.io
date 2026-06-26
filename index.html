@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William | Personal Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="emerald">
+  <main class="page-shell">
+    <section class="profile-panel" aria-label="Personal introduction card">
+      <div class="topbar">
+        <div class="brand-mark" aria-label="William">W</div>
+
+        <div class="controls" aria-label="Display controls">
+          <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language">
+            <span data-i18n="languageButton">English</span>
+          </button>
+
+          <div class="theme-picker" aria-label="Theme color">
+            <button class="theme-dot is-active" type="button" data-theme-choice="emerald" aria-label="Emerald theme"></button>
+            <button class="theme-dot" type="button" data-theme-choice="coral" aria-label="Coral theme"></button>
+            <button class="theme-dot" type="button" data-theme-choice="indigo" aria-label="Indigo theme"></button>
+            <button class="theme-dot" type="button" data-theme-choice="gold" aria-label="Gold theme"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="portrait-wrap" aria-hidden="true">
+          <div class="portrait">
+            <div class="portrait-initial">W</div>
+            <div class="portrait-line line-one"></div>
+            <div class="portrait-line line-two"></div>
+          </div>
+        </div>
+
+        <div class="intro">
+          <p class="eyebrow" data-i18n="eyebrow">個人電子名片</p>
+          <h1 data-i18n="name">William</h1>
+          <p class="role" data-i18n="role">前端開發者 / 數位創作者</p>
+          <p class="bio" data-i18n="bio">
+            我專注於建立清楚、快速且易於使用的網頁體驗，喜歡把想法變成穩定、漂亮、能真正被使用的作品。
+          </p>
+
+          <div class="actions">
+            <a class="primary-action" href="mailto:hello@example.com" data-i18n="email">寄信給我</a>
+            <a class="secondary-action" href="tel:+886900000000" data-i18n="phone">聯絡電話</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="card-label" data-i18n="locationLabel">所在地</span>
+          <strong data-i18n="locationValue">台灣 Taipei</strong>
+        </article>
+        <article class="info-card">
+          <span class="card-label" data-i18n="workLabel">專長</span>
+          <strong data-i18n="workValue">HTML / CSS / JavaScript</strong>
+        </article>
+        <article class="info-card">
+          <span class="card-label" data-i18n="statusLabel">狀態</span>
+          <strong data-i18n="statusValue">開放合作</strong>
+        </article>
+      </div>
+
+      <section class="section-block" aria-labelledby="about-title">
+        <h2 id="about-title" data-i18n="aboutTitle">關於我</h2>
+        <p data-i18n="aboutText">
+          我重視細節、速度與使用者感受。無論是個人品牌頁、活動頁或小型工具，我都希望介面簡潔、資訊清楚，並且在不同裝置上都有舒服的閱讀體驗。
+        </p>
+      </section>
+
+      <section class="section-block" aria-labelledby="skills-title">
+        <h2 id="skills-title" data-i18n="skillsTitle">技能</h2>
+        <div class="skill-list" aria-label="Skills">
+          <span data-i18n="skillOne">響應式設計</span>
+          <span data-i18n="skillTwo">互動介面</span>
+          <span data-i18n="skillThree">品牌網站</span>
+          <span data-i18n="skillFour">原生 JavaScript</span>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
